@@ -14,7 +14,7 @@ incident analysis**.
 I'm always looking to learn, build practical solutions, and grow my
 skills in technology.
 
-### Technologies 
+#### Technologies 
 
 -   **Languages:** Java, Python
 -   **Frameworks:** Spring Boot, Django, Flask
